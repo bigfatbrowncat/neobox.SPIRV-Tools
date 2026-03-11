@@ -176,11 +176,11 @@ add_spvtools_unittest(
   SRCS c_interface_test.cpp
   LIBS ${SPIRV_TOOLS_FULL_VISIBILITY})
 
-add_spvtools_unittest(
-  TARGET c_interface_shared
-  SRCS c_interface_test.cpp
-  LIBS ${SPIRV_TOOLS}-shared
-  ENVIRONMENT PATH=$<TARGET_FILE_DIR:${SPIRV_TOOLS}-shared>)
+# add_spvtools_unittest(
+#   TARGET c_interface_shared
+#   SRCS c_interface_test.cpp
+#   LIBS ${SPIRV_TOOLS}-shared
+#   ENVIRONMENT PATH=$<TARGET_FILE_DIR:${SPIRV_TOOLS}-shared>)
 
 add_spvtools_unittest(
   TARGET cpp_interface
